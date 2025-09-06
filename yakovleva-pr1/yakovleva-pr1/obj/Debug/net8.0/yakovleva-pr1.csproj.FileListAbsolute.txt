@@ -1,0 +1,14 @@
+C:\яковлева пр-31\yakovleva-pr1\yakovleva-pr1\bin\Debug\net8.0\yakovleva-pr1.exe
+C:\яковлева пр-31\yakovleva-pr1\yakovleva-pr1\bin\Debug\net8.0\yakovleva-pr1.deps.json
+C:\яковлева пр-31\yakovleva-pr1\yakovleva-pr1\bin\Debug\net8.0\yakovleva-pr1.runtimeconfig.json
+C:\яковлева пр-31\yakovleva-pr1\yakovleva-pr1\bin\Debug\net8.0\yakovleva-pr1.dll
+C:\яковлева пр-31\yakovleva-pr1\yakovleva-pr1\bin\Debug\net8.0\yakovleva-pr1.pdb
+C:\яковлева пр-31\yakovleva-pr1\yakovleva-pr1\obj\Debug\net8.0\yakovleva-pr1.GeneratedMSBuildEditorConfig.editorconfig
+C:\яковлева пр-31\yakovleva-pr1\yakovleva-pr1\obj\Debug\net8.0\yakovleva-pr1.AssemblyInfoInputs.cache
+C:\яковлева пр-31\yakovleva-pr1\yakovleva-pr1\obj\Debug\net8.0\yakovleva-pr1.AssemblyInfo.cs
+C:\яковлева пр-31\yakovleva-pr1\yakovleva-pr1\obj\Debug\net8.0\yakovleva-pr1.csproj.CoreCompileInputs.cache
+C:\яковлева пр-31\yakovleva-pr1\yakovleva-pr1\obj\Debug\net8.0\yakovleva-pr1.dll
+C:\яковлева пр-31\yakovleva-pr1\yakovleva-pr1\obj\Debug\net8.0\refint\yakovleva-pr1.dll
+C:\яковлева пр-31\yakovleva-pr1\yakovleva-pr1\obj\Debug\net8.0\yakovleva-pr1.pdb
+C:\яковлева пр-31\yakovleva-pr1\yakovleva-pr1\obj\Debug\net8.0\yakovleva-pr1.genruntimeconfig.cache
+C:\яковлева пр-31\yakovleva-pr1\yakovleva-pr1\obj\Debug\net8.0\ref\yakovleva-pr1.dll
